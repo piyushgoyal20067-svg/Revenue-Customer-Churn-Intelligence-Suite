@@ -63,7 +63,7 @@ To turn cleaned, SQL-verified transaction and RFM tables into a single interacti
 ---
 
 ## 6. Screenshots / Demos
-*(Attach your two Power BI dashboard screenshots here)*
+
 * **Page 1: Business Overview** : https://github.com/piyushgoyal20067-svg/Revenue-Customer-Churn-Intelligence-Suite/blob/main/Screenshot%20of%20the%20Dashboard%20Page%201.png
 * **Page 2: RFM Analysis** : https://github.com/piyushgoyal20067-svg/Revenue-Customer-Churn-Intelligence-Suite/blob/main/Screenshot%20of%20Dashboard%20Page%202.png
 ```[cite: 2, 3, 4, 5, 6, 7]
